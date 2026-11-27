@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FridayFind — Black Friday deals, checked</title>
+<meta name="description" content="Black Friday 2026 deals that were actually checked: real prices at real stores, with an honest verdict on each one.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="kicker">Black Friday 2026 · checked <span id="checked-on"></span></p>
+    <h1>FridayFind</h1>
+    <p class="tagline">Real Black Friday deals, checked by hand — with an honest verdict on every one.</p>
+    <p class="stats" id="stats"></p>
+  </div>
+</header>
+
+<main id="app">
+  <section class="controls" aria-label="Find a deal">
+    <label class="search-box">
+      <span class="visually-hidden">Search deals</span>
+      <input id="search" type="search" placeholder="Search a product, brand or store…" autocomplete="off">
+    </label>
+    <div class="filter-row">
+      <label>Category
+        <select id="category"></select>
+      </label>
+      <label>Store
+        <select id="store"></select>
+      </label>
+      <label>Discount
+        <select id="discount">
+          <option value="0">Any discount</option>
+          <option value="20">20% off or more</option>
+          <option value="30">30% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Sort
+        <select id="sort">
+          <option value="pct">Biggest % off</option>
+          <option value="saved">Biggest saving ($)</option>
+          <option value="price-asc">Lowest price</option>
+          <option value="price-desc">Highest price</option>
+        </select>
+      </label>
+      <label class="check-newlow"><input id="newlow" type="checkbox"> New lows only</label>
+    </div>
+  </section>
+
+  <p class="result-count" id="result-count" aria-live="polite"></p>
+
+  <section class="deal-grid" id="deal-grid" aria-label="Deals"></section>
+
+  <section class="detail" id="detail" hidden></section>
+
+  <p class="empty" id="empty" hidden>No deals match that search. Try a different word, store or discount.</p>
+</main>
+
+<footer class="colophon">
+  <p>Every price on this page was read at the named store or in a deals source that names the store, and verified on <strong>27 November 2026</strong>. Prices move fast on Black Friday — always check the price at checkout before you buy.</p>
+  <p>“New low” means the lowest price the source has ever tracked for that product. “Strong price” is a deep cut on a current model. “Routine sale” is a modest cut. “Barely a deal” means the saving is too small to chase. Links go to the store's listing for the exact product named.</p>
+  <p class="fineprint">FridayFind is an independent finder, not affiliated with Amazon, Best Buy, Target, Nintendo or any brand shown. Product names and store names belong to their owners.</p>
+</footer>
+
+<script type="module" src="./main.js"></script>
+</body>
+</html>
